@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Library/
+
+# Xcode / build
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.swp
+*~
+
+# Logs and debug artifacts (local only)
+logs/
+*.log
+SecMon/**/*.ips
+SecMon/**/*.session
+SecMon/WiFi/
+SecMon/com.apple.appstored/
+SecMon/log-sessions*
+
+# Pull/deploy temp
+logs/.device-pull/
+
+# Secrets & signing (never commit)
+*.p12
+*.mobileprovision
+*.cer
+.env
+.env.*
